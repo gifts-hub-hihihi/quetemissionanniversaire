@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Le Défi de Clem - Marry Poppins</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-wrap">
+    <header>
+      <h1>Le Défi de Clem</h1>
+      <p>Clem, prouve que tu es digne d’être aussi fabuleuse que Marry Poppins : vole avec ton parapluie, évite les cheminées et ramasse 150 points.</p>
+    </header>
+
+    <section class="hud">
+      <div>Score : <span id="score">0</span></div>
+      <div>Objectif : <span id="target">150</span></div>
+      <div>Meilleur : <span id="best">0</span></div>
+    </section>
+
+    <canvas id="game" width="900" height="500" aria-label="Jeu Marry Poppins"></canvas>
+
+    <div class="controls">
+      <button id="startBtn">Commencer</button>
+      <button id="pauseBtn">Pause</button>
+      <button id="restartBtn">Recommencer</button>
+    </div>
+
+    <p class="help">
+      Contrôles : ↑ / Espace / clic / toucher pour monter. Relâche pour descendre doucement. Atteins 150 points pour débloquer ton message d’anniversaire.
+    </p>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
